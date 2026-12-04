@@ -432,8 +432,15 @@
       "timestamp": "2026-10-07T09:00:02.311Z"
     }
   ],
-  "ig_total_posts_life_quotes": 248,
+  "ig_total_posts_life_quotes": 249,
   "ig_history_life_quotes": [
+    {
+      "date": "2026-12-04",
+      "postId": "ig-publish-success",
+      "topic": "LifeQuotes: topic: the fake scenarios you make up before falling asleep / the specific anxiety of sending an email and waiting for a reply",
+      "contentPreview": "Published to platform",
+      "timestamp": "2026-12-04T05:12:13.939Z"
+    },
     {
       "date": "2026-12-02",
       "postId": "ig-publish-success",
@@ -636,13 +643,6 @@
       "topic": "LifeQuotes: topic: the specific anxiety of sending an email and waiting for a reply / overanalyzing a text message from 3 years ago",
       "contentPreview": "Published to platform",
       "timestamp": "2026-11-12T12:43:40.164Z"
-    },
-    {
-      "date": "2026-11-12",
-      "postId": "ig-publish-success",
-      "topic": "LifeQuotes: topic: spending money you don't have to fix a bad mood / the existential dread of picking a career path",
-      "contentPreview": "Published to platform",
-      "timestamp": "2026-11-11T21:24:54.500Z"
     }
   ],
   "replied_comment_ids": [
