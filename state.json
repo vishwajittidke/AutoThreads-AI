@@ -6,9 +6,16 @@
   "keep_alive_counter": 0,
   "total_tokens": 8000,
   "total_requests": 16,
-  "ig_total_posts": 219,
+  "ig_total_posts": 220,
   "threads_total_posts": 742,
   "ig_history": [
+    {
+      "date": "2026-12-07",
+      "postId": "ig-publish-success",
+      "topic": "topic: spending money you don't have to fix a bad mood / the dread of Sunday evening",
+      "contentPreview": "Published to platform",
+      "timestamp": "2026-12-06T21:53:08.998Z"
+    },
     {
       "date": "2026-12-05",
       "postId": "ig-publish-success",
@@ -211,13 +218,6 @@
       "topic": "topic: feeling like an NPC in your own life / spending money you don't have to fix a bad mood",
       "contentPreview": "Published to platform",
       "timestamp": "2026-11-10T09:50:06.560Z"
-    },
-    {
-      "date": "2026-11-09",
-      "postId": "ig-publish-success",
-      "topic": "topic: imposter syndrome kicking in at the worst times / wanting to be invited out but not actually wanting to go",
-      "contentPreview": "Published to platform",
-      "timestamp": "2026-11-09T09:48:42.069Z"
     }
   ],
   "threads_history": [
