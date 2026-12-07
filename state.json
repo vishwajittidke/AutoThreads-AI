@@ -1,14 +1,21 @@
 {
-  "last_error": "[Threads] Threads-Reply: Meta API error (400): {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 06:36:10 PDT. The current time is Sunday, 06-Dec-26 20:27:58 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"Aurj3QutKbyrCv5-nuQV5HI\"}}",
-  "last_error_date": "2026-12-07T04:27:58.632Z",
+  "last_error": null,
+  "last_error_date": null,
   "token_created_at": "2026-07-10T00:56:49.000Z",
   "last_manual_commit": "2026-07-10T00:56:49.000Z",
   "keep_alive_counter": 0,
   "total_tokens": 8000,
   "total_requests": 16,
-  "ig_total_posts": 220,
+  "ig_total_posts": 221,
   "threads_total_posts": 742,
   "ig_history": [
+    {
+      "date": "2026-12-07",
+      "postId": "ig-publish-success",
+      "topic": "topic: hating small talk but being terrified of deep conversations / scrolling reels for 4 hours while your to-do list cries",
+      "contentPreview": "Published to platform",
+      "timestamp": "2026-12-07T11:32:49.074Z"
+    },
     {
       "date": "2026-12-07",
       "postId": "ig-publish-success",
@@ -211,13 +218,6 @@
       "topic": "topic: imposter syndrome kicking in at the worst times / spending money you don't have to fix a bad mood",
       "contentPreview": "Published to platform",
       "timestamp": "2026-11-10T20:49:56.236Z"
-    },
-    {
-      "date": "2026-11-10",
-      "postId": "ig-publish-success",
-      "topic": "topic: feeling like an NPC in your own life / spending money you don't have to fix a bad mood",
-      "contentPreview": "Published to platform",
-      "timestamp": "2026-11-10T09:50:06.560Z"
     }
   ],
   "threads_history": [
