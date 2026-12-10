@@ -1,14 +1,21 @@
 {
-  "last_error": "[Threads] Threads-Reply: Meta API error (400): {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 06:36:10 PDT. The current time is Wednesday, 09-Dec-26 23:02:07 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"Aai4hfVpqQ_vaH6InecTZOV\"}}",
-  "last_error_date": "2026-12-10T07:02:07.061Z",
+  "last_error": null,
+  "last_error_date": null,
   "token_created_at": "2026-07-10T00:56:49.000Z",
   "last_manual_commit": "2026-07-10T00:56:49.000Z",
   "keep_alive_counter": 0,
   "total_tokens": 8000,
   "total_requests": 16,
-  "ig_total_posts": 223,
+  "ig_total_posts": 224,
   "threads_total_posts": 742,
   "ig_history": [
+    {
+      "date": "2026-12-10",
+      "postId": "ig-publish-success",
+      "topic": "topic: hating small talk but being terrified of deep conversations / the existential dread of picking a career path",
+      "contentPreview": "Published to platform",
+      "timestamp": "2026-12-10T16:52:06.959Z"
+    },
     {
       "date": "2026-12-09",
       "postId": "ig-publish-success",
@@ -211,13 +218,6 @@
       "topic": "topic: romanticizing your life for 5 minutes then giving up / the dread of Sunday evening",
       "contentPreview": "Published to platform",
       "timestamp": "2026-11-13T09:30:47.172Z"
-    },
-    {
-      "date": "2026-11-12",
-      "postId": "ig-publish-success",
-      "topic": "topic: imposter syndrome kicking in at the worst times / the dread of Sunday evening",
-      "contentPreview": "Published to platform",
-      "timestamp": "2026-11-12T09:50:44.415Z"
     }
   ],
   "threads_history": [
