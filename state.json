@@ -1,6 +1,6 @@
 {
-  "last_error": "[Instagram] IG: All Gemini API keys failed after maximum retries.",
-  "last_error_date": "2026-12-13T16:06:50.561Z",
+  "last_error": null,
+  "last_error_date": null,
   "token_created_at": "2026-07-10T00:56:49.000Z",
   "last_manual_commit": "2026-07-10T00:56:49.000Z",
   "keep_alive_counter": 0,
@@ -432,8 +432,15 @@
       "timestamp": "2026-10-07T09:00:02.311Z"
     }
   ],
-  "ig_total_posts_life_quotes": 260,
+  "ig_total_posts_life_quotes": 261,
   "ig_history_life_quotes": [
+    {
+      "date": "2026-12-14",
+      "postId": "ig-publish-success",
+      "topic": "LifeQuotes: topic: the sheer exhaustion of being perceived by others / the specific rage of your earphones getting caught on a doorknob",
+      "contentPreview": "Published to platform",
+      "timestamp": "2026-12-13T19:02:34.729Z"
+    },
     {
       "date": "2026-12-13",
       "postId": "ig-publish-success",
@@ -636,13 +643,6 @@
       "topic": "LifeQuotes: topic: hyper-fixating on a new hobby for 3 days then dropping it / the fake scenarios you make up before falling asleep",
       "contentPreview": "Published to platform",
       "timestamp": "2026-11-19T22:09:06.729Z"
-    },
-    {
-      "date": "2026-11-19",
-      "postId": "ig-publish-success",
-      "topic": "LifeQuotes: topic: forgetting why you walked into a room and questioning your reality / imposter syndrome kicking in at the worst times",
-      "contentPreview": "Published to platform",
-      "timestamp": "2026-11-19T13:02:25.195Z"
     }
   ],
   "replied_comment_ids": [
