@@ -1,6 +1,6 @@
 {
-  "last_error": "[Threads] Threads: Meta API error (500): {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 06:36:10 PDT. The current time is Tuesday, 15-Dec-26 13:46:06 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AZm_MnAsD2_iZTkEuLafU8s\"}}",
-  "last_error_date": "2026-12-15T21:46:06.128Z",
+  "last_error": null,
+  "last_error_date": null,
   "token_created_at": "2026-07-10T00:56:49.000Z",
   "last_manual_commit": "2026-07-10T00:56:49.000Z",
   "keep_alive_counter": 0,
@@ -432,8 +432,15 @@
       "timestamp": "2026-10-07T09:00:02.311Z"
     }
   ],
-  "ig_total_posts_life_quotes": 262,
+  "ig_total_posts_life_quotes": 263,
   "ig_history_life_quotes": [
+    {
+      "date": "2026-12-16",
+      "postId": "ig-publish-success",
+      "topic": "LifeQuotes: topic: overanalyzing a text message from 3 years ago / hating small talk but being terrified of deep conversations",
+      "contentPreview": "Published to platform",
+      "timestamp": "2026-12-16T00:20:58.185Z"
+    },
     {
       "date": "2026-12-15",
       "postId": "ig-publish-success",
@@ -636,13 +643,6 @@
       "topic": "LifeQuotes: topic: the sudden urge to change your entire life at 2am / imposter syndrome kicking in at the worst times / 2am delusion vs 7am reality",
       "contentPreview": "Published to platform",
       "timestamp": "2026-11-20T21:48:35.336Z"
-    },
-    {
-      "date": "2026-11-20",
-      "postId": "ig-publish-success",
-      "topic": "LifeQuotes: topic: the fear of running into someone you vaguely know in public / hating small talk but being terrified of deep conversations",
-      "contentPreview": "Published to platform",
-      "timestamp": "2026-11-20T12:51:55.513Z"
     }
   ],
   "replied_comment_ids": [
