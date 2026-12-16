@@ -1,6 +1,6 @@
 {
-  "last_error": "[Threads] Threads: Meta API error (500): {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 06:36:10 PDT. The current time is Wednesday, 16-Dec-26 05:35:01 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"Av7QaZMVl8-AeNdUU4JXNLm\"}}",
-  "last_error_date": "2026-12-16T13:35:01.966Z",
+  "last_error": null,
+  "last_error_date": null,
   "token_created_at": "2026-07-10T00:56:49.000Z",
   "last_manual_commit": "2026-07-10T00:56:49.000Z",
   "keep_alive_counter": 0,
@@ -432,8 +432,15 @@
       "timestamp": "2026-10-07T09:00:02.311Z"
     }
   ],
-  "ig_total_posts_life_quotes": 263,
+  "ig_total_posts_life_quotes": 264,
   "ig_history_life_quotes": [
+    {
+      "date": "2026-12-16",
+      "postId": "ig-publish-success",
+      "topic": "LifeQuotes: topic: the fake scenarios you make up before falling asleep / the specific anxiety of sending an email and waiting for a reply / imaginary fired arc",
+      "contentPreview": "Published to platform",
+      "timestamp": "2026-12-16T15:23:20.116Z"
+    },
     {
       "date": "2026-12-16",
       "postId": "ig-publish-success",
@@ -636,13 +643,6 @@
       "topic": "LifeQuotes: topic: the fake scenarios you make up before falling asleep / scrolling reels for 4 hours while your to-do list cries",
       "contentPreview": "Published to platform",
       "timestamp": "2026-11-21T12:40:22.533Z"
-    },
-    {
-      "date": "2026-11-21",
-      "postId": "ig-publish-success",
-      "topic": "LifeQuotes: topic: the sudden urge to change your entire life at 2am / imposter syndrome kicking in at the worst times / 2am delusion vs 7am reality",
-      "contentPreview": "Published to platform",
-      "timestamp": "2026-11-20T21:48:35.336Z"
     }
   ],
   "replied_comment_ids": [
