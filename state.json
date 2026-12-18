@@ -6,9 +6,16 @@
   "keep_alive_counter": 0,
   "total_tokens": 8000,
   "total_requests": 16,
-  "ig_total_posts": 231,
+  "ig_total_posts": 232,
   "threads_total_posts": 742,
   "ig_history": [
+    {
+      "date": "2026-12-19",
+      "postId": "ig-publish-success",
+      "topic": "topic: hyper-fixating on a new hobby for 3 days then dropping it / hating small talk but being terrified of deep conversations",
+      "contentPreview": "Published to platform",
+      "timestamp": "2026-12-18T18:55:28.226Z"
+    },
     {
       "date": "2026-12-18",
       "postId": "ig-publish-success",
@@ -211,13 +218,6 @@
       "topic": "topic: procrastinating actual work by doing fake productive tasks / wanting to be invited out but not actually wanting to go",
       "contentPreview": "Published to platform",
       "timestamp": "2026-11-22T09:46:49.593Z"
-    },
-    {
-      "date": "2026-11-21",
-      "postId": "ig-publish-success",
-      "topic": "topic: forgetting why you walked into a room and questioning your reality / imposter syndrome kicking in at the worst times",
-      "contentPreview": "Published to platform",
-      "timestamp": "2026-11-21T09:51:21.680Z"
     }
   ],
   "threads_history": [
