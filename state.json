@@ -1,6 +1,6 @@
 {
-  "last_error": "[Threads] Threads-Reply: Meta API error (400): {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 06:36:10 PDT. The current time is Friday, 18-Dec-26 10:14:38 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AaF9Jttoy0mvECXkAhAgW9_\"}}",
-  "last_error_date": "2026-12-18T18:14:38.546Z",
+  "last_error": null,
+  "last_error_date": null,
   "token_created_at": "2026-07-10T00:56:49.000Z",
   "last_manual_commit": "2026-07-10T00:56:49.000Z",
   "keep_alive_counter": 0,
@@ -432,8 +432,15 @@
       "timestamp": "2026-10-07T09:00:02.311Z"
     }
   ],
-  "ig_total_posts_life_quotes": 267,
+  "ig_total_posts_life_quotes": 268,
   "ig_history_life_quotes": [
+    {
+      "date": "2026-12-19",
+      "postId": "ig-publish-success",
+      "topic": "LifeQuotes: topic: overanalyzing a text message from 3 years ago / the sudden urge to change your entire life at 2am",
+      "contentPreview": "Published to platform",
+      "timestamp": "2026-12-18T18:53:03.396Z"
+    },
     {
       "date": "2026-12-18",
       "postId": "ig-publish-success",
@@ -636,13 +643,6 @@
       "topic": "LifeQuotes: topic: the dread of Sunday evening / the sudden urge to change your entire life at 2am",
       "contentPreview": "Published to platform",
       "timestamp": "2026-11-23T14:34:46.801Z"
-    },
-    {
-      "date": "2026-11-23",
-      "postId": "ig-publish-success",
-      "topic": "LifeQuotes: topic: hating small talk but being terrified of deep conversations / the sheer exhaustion of being perceived by others",
-      "contentPreview": "Published to platform",
-      "timestamp": "2026-11-22T20:44:02.495Z"
     }
   ],
   "replied_comment_ids": [
