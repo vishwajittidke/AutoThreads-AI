@@ -1,6 +1,6 @@
 {
-  "last_error": "[Instagram] IG: All Gemini API keys failed after maximum retries.",
-  "last_error_date": "2026-12-21T08:53:22.782Z",
+  "last_error": "[Threads] Threads: Meta API error (500): {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 06:36:10 PDT. The current time is Monday, 21-Dec-26 01:01:17 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AuQWPyRekj1vzDv1WiRkP13\"}}",
+  "last_error_date": "2026-12-21T09:01:17.174Z",
   "token_created_at": "2026-07-10T00:56:49.000Z",
   "last_manual_commit": "2026-07-10T00:56:49.000Z",
   "keep_alive_counter": 0,
