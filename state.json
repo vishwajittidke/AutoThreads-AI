@@ -1,6 +1,6 @@
 {
-  "last_error": "[Threads] Threads-Reply: Meta API error (400): {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 06:36:10 PDT. The current time is Sunday, 27-Dec-26 05:46:27 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AFJ0CD4KN-e6xNgG53P82Ej\"}}",
-  "last_error_date": "2026-12-27T13:46:27.757Z",
+  "last_error": null,
+  "last_error_date": null,
   "token_created_at": "2026-07-10T00:56:49.000Z",
   "last_manual_commit": "2026-07-10T00:56:49.000Z",
   "keep_alive_counter": 0,
@@ -432,8 +432,15 @@
       "timestamp": "2026-10-07T09:00:02.311Z"
     }
   ],
-  "ig_total_posts_life_quotes": 282,
+  "ig_total_posts_life_quotes": 283,
   "ig_history_life_quotes": [
+    {
+      "date": "2026-12-28",
+      "postId": "ig-publish-success",
+      "topic": "LifeQuotes: topic: the sudden urge to change your entire life at 2am / hating small talk but being terrified of deep conversations",
+      "contentPreview": "Published to platform",
+      "timestamp": "2026-12-27T18:52:14.278Z"
+    },
     {
       "date": "2026-12-27",
       "postId": "ig-publish-success",
@@ -636,13 +643,6 @@
       "topic": "LifeQuotes: topic: wanting to be invited out but not actually wanting to go / the sudden urge to change your entire life at 2am",
       "contentPreview": "Published to platform",
       "timestamp": "2026-12-06T21:51:18.311Z"
-    },
-    {
-      "date": "2026-12-06",
-      "postId": "ig-publish-success",
-      "topic": "LifeQuotes: topic: the fake scenarios you make up before falling asleep / forgetting why you walked into a room and questioning your reality",
-      "contentPreview": "Published to platform",
-      "timestamp": "2026-12-06T13:36:20.371Z"
     }
   ],
   "replied_comment_ids": [
