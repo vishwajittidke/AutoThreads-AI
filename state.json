@@ -1,6 +1,6 @@
 {
-  "last_error": null,
-  "last_error_date": null,
+  "last_error": "[Threads] Threads-Reply: Meta API error (400): {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 06:36:10 PDT. The current time is Monday, 28-Dec-26 14:49:53 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AdsJ329MjOvE7T8d5UrN5kd\"}}",
+  "last_error_date": "2026-12-28T22:49:53.540Z",
   "token_created_at": "2026-07-10T00:56:49.000Z",
   "last_manual_commit": "2026-07-10T00:56:49.000Z",
   "keep_alive_counter": 0,
