@@ -1,6 +1,6 @@
 {
-  "last_error": "[Threads] Threads-Reply: Meta API error (400): {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 12-Oct-26 06:36:10 PDT. The current time is Monday, 28-Dec-26 04:01:44 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AZLtCVPGwcFXwnnWvljJzPv\"}}",
-  "last_error_date": "2026-12-28T12:01:44.910Z",
+  "last_error": null,
+  "last_error_date": null,
   "token_created_at": "2026-07-10T00:56:49.000Z",
   "last_manual_commit": "2026-07-10T00:56:49.000Z",
   "keep_alive_counter": 0,
@@ -432,8 +432,15 @@
       "timestamp": "2026-10-07T09:00:02.311Z"
     }
   ],
-  "ig_total_posts_life_quotes": 283,
+  "ig_total_posts_life_quotes": 284,
   "ig_history_life_quotes": [
+    {
+      "date": "2026-12-28",
+      "postId": "ig-publish-success",
+      "topic": "LifeQuotes: topic: the dread of Sunday evening / the existential dread of picking a career path",
+      "contentPreview": "Published to platform",
+      "timestamp": "2026-12-28T13:05:26.004Z"
+    },
     {
       "date": "2026-12-28",
       "postId": "ig-publish-success",
@@ -636,13 +643,6 @@
       "topic": "LifeQuotes: topic: the sheer exhaustion of being perceived by others / the sudden urge to change your entire life at 2am",
       "contentPreview": "Published to platform",
       "timestamp": "2026-12-07T15:13:49.422Z"
-    },
-    {
-      "date": "2026-12-07",
-      "postId": "ig-publish-success",
-      "topic": "LifeQuotes: topic: wanting to be invited out but not actually wanting to go / the sudden urge to change your entire life at 2am",
-      "contentPreview": "Published to platform",
-      "timestamp": "2026-12-06T21:51:18.311Z"
     }
   ],
   "replied_comment_ids": [
